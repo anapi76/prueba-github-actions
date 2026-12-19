@@ -1,0 +1,17 @@
+name: Hola Mundo CI
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  hola-mundo-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+
+      - name: Mostrar mensaje
+        run: echo "¡Hola Mundo GitHub Actions!"
